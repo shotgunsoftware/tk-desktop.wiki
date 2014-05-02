@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.7
+Bug fix to explicitly add .pyd file on windows for osutils extension.
+
 # v0.1.6
 Added ability to choose Pipeline Configurations other than Primary.
 
@@ -27,6 +30,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
