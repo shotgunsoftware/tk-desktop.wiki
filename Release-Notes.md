@@ -3,6 +3,20 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.12
+Major update of the engine, including setup project UI and no requirement for PySide/PyQt for project pythons.
+
+*Details:*
+
+- Added setup project UI for when clicking on a project that has not been setup in Toolkit
+- Added instructions for turning on Toolkit when connecting to a site with Toolkit off
+- Remember what groups are expanded
+- Console window for logging
+- Highlight matching characters from the fuzzy search algorithm
+- Use the login framework
+- Added ability to refresh the project model
+
+
 # v0.1.11
 Fix for disabled Shotgun menu in some launched apps.
 
@@ -47,6 +61,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
