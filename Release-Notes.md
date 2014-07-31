@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.13
+Lots of GUI changes.
+
+*Details:*
+
+No longer show the console automatically
+Remove preferences dialog
+Project thumbnails squared
+Fix for auto-hide when a sub-dialog got focus
+Don't show empty groups
+About screen
+No recent projects shelf
+Various other visual tweaks
+
+
 # v0.1.12
 Major update of the engine, including setup project UI and no requirement for PySide/PyQt for project pythons.
 
@@ -61,6 +76,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
