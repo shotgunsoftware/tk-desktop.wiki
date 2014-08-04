@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.15
+Visual polish.  Fix for copying from the console.
+
+*Details:*
+
+Fix for right clicking on a project or command triggering it
+Fixed Console menu.  Made copy work.
+Search icon highlights on hover
+Preserve Project thumbnail size and grow to handle long Project Names
+Clip long project names for the project header
+Pretty up the Shotgun and User buttons a little
+Default values to strip "Launching" from default config's launcher setup
+Updated about screen
+
+
 # v0.1.14
 Fix for bug that broke project filtering via the search box
 
@@ -79,6 +94,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
