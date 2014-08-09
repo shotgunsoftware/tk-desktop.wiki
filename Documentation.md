@@ -6,7 +6,7 @@ This doc is a short users guide for the Desktop app.  If you are looking for a
 guide on how to get started with Toolkit, please see our documentation on
 setting up your first project:
 
-LINKBOX_DOC:57:Setting up your first Project
+LINKBOX_DOC:1:Setting up your first Project
 
 If you have already set up your first project and you are looking for help
 configuring it to meet your needs, see our 'next steps' documentation:
