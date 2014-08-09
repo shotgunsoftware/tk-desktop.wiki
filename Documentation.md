@@ -1,5 +1,3 @@
-# Introduction
-
 The tk-desktop engine is an application to let you easily run your Toolkit apps.
 It is a system tray based window that makes it easy to get started with Toolkit,
 setup Projects for Toolkit, and access your Projects' pipeline.
