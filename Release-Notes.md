@@ -3,14 +3,6 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.0.11
-Example release for Robert
-
-*Details:*
-
-This should be removed.
-
-
 # v1.0.10
 Display better error message when project is already set up
 
