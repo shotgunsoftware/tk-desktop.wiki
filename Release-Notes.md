@@ -4,6 +4,14 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v8.8.8
+'Filtering
+
+*Details:*
+
+'Filtering
+
+
+# v8.8.8
 'summary
 
 *Details:*
@@ -192,6 +200,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
