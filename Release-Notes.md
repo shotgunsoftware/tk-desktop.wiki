@@ -4,35 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.12
-'Fixed
+Fixed a bug with Shotgun Desktop 1.02. 
 
 *Details:*
 
-'Fixed
-
-
-# v8.8.8
-'Filtering
-
-*Details:*
-
-'Filtering
-
-
-# v8.8.8
-'summary
-
-*Details:*
-
-'testing
-
-
-# v8.8.8
-'Filtering
-
-*Details:*
-
-'Filtering
+Fixed a bug with Shotgun Desktop 1.02. 
 
 
 # v1.0.11
