@@ -13,9 +13,6 @@ Better error handling around missing Python interpreter. Misc changes.
 - Updated copyright notice.
 
 
-# v2.0.0RC1
-Release candidate 1 for the tk-core-v0.16.0-enabled desktop engine.
-
 # v1.0.12
 Fixed a bug with Shotgun Desktop 1.02. 
 
