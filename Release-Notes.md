@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.1
+Tweaked when credentials are refreshed.
+
+*Details:*
+
+When the project configuration is login based, the desktop engine will refresh the credentials before launching any app, possibly prompting the user for this password., even if the site project is script based.
+
+
 # v2.0.0
 Added support for login based authentication from v0.16.0.
 
@@ -206,6 +214,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
