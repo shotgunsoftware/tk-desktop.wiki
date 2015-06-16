@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.0.4
-Fixes the "Project filesystem folder" launcher.
+Fixes the Project filesystem folder launcher.
 
 # v2.0.3
 Fixes a crash when adding the tk-desktop engine to the project context.
