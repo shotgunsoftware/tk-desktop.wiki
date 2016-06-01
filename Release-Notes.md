@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.11
+**2016-Jun-01**
+
+No longer use the event log for tracking recent activity
+
+*Details:*
+
+Improves performance by storing recents using the settings module instead of requiring calls to Shotgun.
+
+
 # v2.0.10
 **2016-Feb-22**
 
@@ -262,6 +272,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
