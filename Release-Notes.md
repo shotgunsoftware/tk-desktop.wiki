@@ -3,15 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.0.15
-**2016-Aug-3**
+# v2.0.16
+**2016-Aug-10**
 
-Fixes for hanging Python processes and the initial launch of a Dialog being hidden.
-
-# v2.0.14
-**2016-Jul-25**
-
-Update to work with the new logging API in core 0.18.13.
+Fix for exception that can occur when turning show_recents off.
+Note: v2.0.14 and v2.0.15 were skipped due to issues found in QA.
 
 # v2.0.13
 **2016-Jun-07**
