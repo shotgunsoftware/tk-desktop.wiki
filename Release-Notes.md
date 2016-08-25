@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.19
+**2016-Aug-25**
+
+Updates the framework dependencies to the latest major version.
+
 # v2.0.18
 **2016-Aug-23**
 
@@ -300,6 +305,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
