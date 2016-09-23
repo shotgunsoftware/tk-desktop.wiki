@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.22
 **2016-Sep-23**
 
-Fixes a bug on pipeline configuration switch and some UI glitches.
+Fixes multiple UI issues.
 
 *Details:*
 
