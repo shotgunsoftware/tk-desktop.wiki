@@ -6,7 +6,13 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.22
 **2016-Sep-23**
 
-Fixes a bug on pipeline configuration switch and some UI glitches
+Fixes a bug on pipeline configuration switch and some UI glitches.
+
+*Details:*
+
+- The project menu at the top right no longer grows as you switch pipeline configurations.
+- The "Refresh Projects" menu item in the user menu at the bottom right is no longer present when inside a project.
+- The "Setup Project" message is no longer rendered over the launcher icons after configuring a project. 
 
 # v2.0.21
 **2016-Sep-09**
