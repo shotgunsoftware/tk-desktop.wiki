@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.23
+**2016-Dec-06**
+
+Show or hide project menu item Project
+
+*Details:*
+
+Show or hide project menu item Project Filesystem Folder based on the availability of the project locations.
+
+
 # v2.0.22
 **2016-Sep-23**
 
@@ -326,6 +336,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
