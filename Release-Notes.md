@@ -6,11 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.23
 **2016-Dec-06**
 
-Show or hide project menu item Project
+Show or hide project menu item 'Project Filesystem Folder'.
 
 *Details:*
 
-Show or hide project menu item Project Filesystem Folder based on the availability of the project locations.
+Show or hide project menu item 'Project Filesystem Folder' based on the availability of the project locations.
 
 
 # v2.0.22
