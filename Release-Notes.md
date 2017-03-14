@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.24
+**2017-Mar-14**
+
+Fixes an authentication issue when two conflicting cores use different strategies to find the authentication.yml files.
+
 # v2.0.23
 **2016-Dec-06**
 
@@ -336,6 +341,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
