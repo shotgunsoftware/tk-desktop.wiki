@@ -6,6 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.0.26
 **2017-Mar-22**
 
+Fixes an authentication bug and a window positioning one on Windows 10.
+
+# v2.0.26
+**2017-Mar-22**
+
 Fixes an authentication related issue and a window positioning bug on Windows 10.
 
 *Details:*
@@ -346,6 +351,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
