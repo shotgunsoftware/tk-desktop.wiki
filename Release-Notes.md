@@ -3,15 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.0.25
-**2017-Mar-15**
+# v2.0.26
+**2017-Mar-22**
 
-Fixes an issue where the desktop would sometime be displayed partially offscreen.
+Fixes an authentication related issue and a window positioning bug on Windows 10.
 
-# v2.0.24
-**2017-Mar-14**
+*Details:*
 
-Fixes an authentication issue when two conflicting cores use different strategies to find the authentication.yml files.
+- On Windows 10, the Shotgun Desktop dialog will not be cropped if the tray area is too small.
+- Fixes an authentication issue that can arise when using 0.18-based projects with Shotgun Desktop. In those circumstances, the Shotgun Desktop would not display the available Toolkit applications after selecting a project.
 
 # v2.0.23
 **2016-Dec-06**
