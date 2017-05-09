@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.1.0
 **2017-May-09**
+
 This release note is a placeholder. It should be fleshed out before the actual release.
 
 # v2.0.28
