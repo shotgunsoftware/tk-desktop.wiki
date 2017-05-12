@@ -3,10 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.1.0
-**2017-May-09**
+# v2.1.1
+**2017-May-12**
 
-This release note is a placeholder. It should be fleshed out before the actual release.
+Adds support for Shotgun Integrations.
 
 # v2.0.28
 **2017-Mar-30**
