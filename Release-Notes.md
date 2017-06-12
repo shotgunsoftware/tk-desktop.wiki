@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.2.3
+**2017-Jun-12**
+
+Various UI enhancements and fixes to the Shotgun Desktop and adds Shotgun Desktop version tracking.
+
+*Details:*
+
+This release fixes numerous UI in addition to reporting usage statistics to Shotgun on which version of the Shotgun Desktop is being used.
+
+The various UI enhancements fixes are:
+- Product name is no longer displayed twice on shortcuts.
+- Adds a Help menu to the user menu.
+- Fixed some links pointing to outdated documentation.
+- Toolkit apps launched from the Shotgun Desktop will now log back to the Shotgun Desktop console.
+
 # v2.2.2
 **2017-Jun-07**
 
