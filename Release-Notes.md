@@ -6,11 +6,9 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.2.3
 **2017-Jun-12**
 
-Various UI enhancements and fixes to the Shotgun Desktop and adds Shotgun Desktop version tracking.
+This release fixes some UI issues in addition to reporting usage statistics to Shotgun about which version of the Shotgun Desktop is being used.
 
 *Details:*
-
-This release fixes numerous UI in addition to reporting usage statistics to Shotgun on which version of the Shotgun Desktop is being used.
 
 The various UI enhancements fixes are:
 - Product name is no longer displayed twice on shortcuts.
