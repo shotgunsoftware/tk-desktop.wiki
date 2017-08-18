@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.8
+**2017-Aug-18**
+
+Ensures widget instance is properly returned from show_panel
+
 # v2.3.7
 **2017-Jul-25**
 
@@ -409,6 +414,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
