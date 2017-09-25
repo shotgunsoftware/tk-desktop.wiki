@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Hides Regenerate Certificates option when using shotgunlocalhost.com.
 
-# v2.3.9
-**2017-Sep-01**
-
-Do not show Regenerate Certificates if the server uses the certificate for shotgunlocalhost.com.
-
 # v2.3.8
 **2017-Aug-18**
 
