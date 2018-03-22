@@ -3,8 +3,8 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.4.5
-**2018-Mar-19**
+# v2.4.6
+**2018-Mar-22**
 
 Shotgun Desktop will not freeze when downloading big configurations from Shotgun.
 
