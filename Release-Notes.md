@@ -6,6 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.4.6
 **2018-Mar-22**
 
+Shotgun Desktop will now provide a clearer error message when a pipeline configuration has not been properly configured.
+
+# v2.4.5
+**2018-Mar-19**
+
 Shotgun Desktop will not freeze when downloading big configurations from Shotgun.
 
 # v2.4.3
