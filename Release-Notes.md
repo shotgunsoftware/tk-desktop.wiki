@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Better error handling when tank_name is not set on a project.
 
-# v2.4.8
-**2018-Mar-27**
-
-Better error handling when tank_name is not set on a project.
-
 # v2.4.6
 **2018-Mar-22**
 
