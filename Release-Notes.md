@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.12
+**2018-Jun-27**
+
+Fixes a bug where Project Filesystem Folder would not be displayed in the Desktop menu.
+
+*Details:*
+
+Note that this fix is applicable only to projects configured through the Advanced Project Setup. Cloud-based and descriptor-based configurations cannot display this menu item at the moment due to a technical limitation.
+
+
 # v2.4.11
 **2018-Apr-17**
 
@@ -469,6 +479,8 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
+
+
 
 
 
