@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.13
+**2020-Jan-07**
+
+Shotgun Desktop should now log a full error traceback if an error occurs when loading a project configuration, or when running an app.
+
 # v2.4.12
 **2018-Jun-27**
 
