@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.14
+**2020-Jan-24**
+
+Fixes a regression in the last release, where python processes would be left orphaned instead of being closed when leaving the project in Shotgun Desktop.
+
 # v2.4.13
 **2020-Jan-07**
 
@@ -484,7 +489,6 @@ Initial app store release.
 # v0.0.1
 
 Initial test release
-
 
 
 
