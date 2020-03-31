@@ -3,9 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.5.0.placeholder
-Thanks to @aparna-d2 for adding Pyside2 support
+# v2.5.0
+**2020-Mar-31**
+Projects using a Python 3 interpreter can now be launched from Shotgun Desktop.
 
+**Details:**
+
+Once a project has been configured to use Python 3 by editing the `config/core/interpreter_<os>.cfg` file inside a centralized configuration or the `core/interpreter_<os>.cfg` inside a distributed or descriptor-based configuration, Shotgun Desktop will launch that project with Python 3.
+
+Thank you to @aparna-d2 for providing the PySide2 support code.
 
 # v2.4.14
 **2020-Jan-24**
