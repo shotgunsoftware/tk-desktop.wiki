@@ -5,9 +5,10 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v2.5.0
 **2020-Mar-31**
+
 Projects using a Python 3 interpreter can now be launched from Shotgun Desktop.
 
-**Details:**
+*Details:*
 
 Once a project has been configured to use Python 3 by editing the `config/core/interpreter_<os>.cfg` file inside a centralized configuration or the `core/interpreter_<os>.cfg` inside a distributed or descriptor-based configuration, Shotgun Desktop will launch that project with Python 3.
 
