@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.0
+**2020-Apr-23**
+
+Fixes an issue where icons get highlighted and stay highlighted when the mouse cursor is over the Shotgun Desktop after opening a project.
+
 # v2.5.0
 **2020-Mar-31**
 
