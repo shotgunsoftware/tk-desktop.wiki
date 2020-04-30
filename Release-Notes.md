@@ -3,8 +3,8 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.5.1
-**2020-Apr-23**
+# v2.5.2
+**2020-May-4**
 
 Fixes icon highlighting when opening a project and better handling of projects launched with Python 3.
 
