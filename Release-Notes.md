@@ -3,15 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.5.2
-**2020-May-4**
+# v2.5.3
+**2020-May-7**
 
 Fixes icon highlighting when opening a project and better handling of projects launched with Python 3.
 
 *Details:*
 
 - We've improved error reporting when launching a project with Python 3 when some components in that project are not Python 3 compliant.
-- We've fixed an issue where icons get highlighted and stay highlighted when the mouse cursor is over the Shotgun Desktop after opening a project.
+- Fixed an issue where proxy settings could prevent a project from being launched.
+- We've fixed an issue where icons get highlighted and stay highlighted when the mouse cursor is over 
+the Shotgun Desktop after opening a project.
 
 # v2.5.0
 **2020-Mar-31**
