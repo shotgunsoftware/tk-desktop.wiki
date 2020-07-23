@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.5
+**2020-Jul-23**
+
+Make sure the engine shuts down properly by calling destroy() and not destroy_engine()
+
 # v2.5.4
 **2020-Jul-15**
 
