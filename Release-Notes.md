@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.5.6
 **2020-Aug-05**
 
-Fixes an issue on Mac where keyboard input couldn't be entered on any Project launched Toolkit apps from SG Desktop.
+Fixes an issue on MacOS where keyboard input couldn't be entered on any Toolkit apps launched from a project in SG Desktop.
 
 # v2.5.5
 **2020-Jul-23**
