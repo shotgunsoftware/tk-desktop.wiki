@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.7
+**2020-Sep-02**
+
+Reactivates the browser integration when using the Shotgun Desktop in Python 3 mode.
+
+**Details:**
+
+Note that as of this release, a Python 3 version of Shotgun Desktop has not been released yet. Be patient. :)
+
 # v2.5.6
 **2020-Aug-05**
 
