@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.10
+**2020-Dec-7**
+
+Better user experience for first time users of the Shotgun Desktop.
+
+*Details:*
+
+- Shotgun Desktop's dialog will now be displayed the first time it is launched instead of being minimized to the system tray.
+- When a first-time user closes the dialog, a pop-up will be shown letting them know the app is now in the system tray. Unfortunately, this behaviour only works on Shotgun Desktop v1.6.1 and up.
+
 # v2.5.9
 **2020-Oct-23**
 
