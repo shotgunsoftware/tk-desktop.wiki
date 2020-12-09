@@ -16,7 +16,7 @@ Better user experience for first time users of the Shotgun Desktop.
 *Details:*
 
 - Shotgun Desktop's dialog will now be displayed the first time it is launched instead of being minimized to the system tray.
-- When a first-time user closes the dialog, a pop-up will be shown letting them know the app is now in the system tray. Unfortunately, this behaviour only works on Shotgun Desktop v1.6.1 and up.
+- When a first-time user closes the dialog, a pop-up will be shown letting them know the app is now in the system tray. Due to a limitation on macOS, builds older than v1.6.1 will not show this message.
 
 # v2.5.9
 **2020-Oct-23**
