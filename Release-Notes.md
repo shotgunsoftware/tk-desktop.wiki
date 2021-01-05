@@ -3,13 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.12
+**2021-Jan-05**
+
+Fixes an error that occurred when opening SG Desktop and restoring the previous window position.
+
 # v2.5.11
-**2020-Dec-8**
+**2020-Dec-08**
 
 Switches from using the support email alias to pointing to the support site
 
 # v2.5.10
-**2020-Dec-7**
+**2020-Dec-07**
 
 Better user experience for first time users of the Shotgun Desktop.
 
@@ -53,7 +58,7 @@ Make sure the engine shuts down properly by calling destroy() and not destroy_en
 Multiple fixes for the Shotgun Desktop running with Python 3.
 
 # v2.5.3
-**2020-May-7**
+**2020-May-07**
 
 Fixes icon highlighting when opening a project and better handling of projects launched with Python 3.
 
