@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.5.13
 **2021-Jan-21**
 
-Update to the about box.
+Updated the about box.
 
 # v2.5.12
 **2021-Jan-05**
