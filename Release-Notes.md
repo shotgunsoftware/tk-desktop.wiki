@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.2
+** 2022-Feb-01**
+
+Fixes some errors that occurred when using PySide2 v5.15.
+
+*Details*
+
+- Opening SG Desktop and restoring the previous selected project.
+- When returning to the projects list the desktop application was crashing.
+
+
 # v2.6.1
 **2021-Nov-30**
 
