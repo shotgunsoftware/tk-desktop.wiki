@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.4
+**2022-May-17**
+
+Catches and handles the AttributeErrror exception that rises when the AppKit.NSApp object is NoneType, also upgrades Black to v22.3.0.
+
 # v2.6.3
 **2022-March-28**
 
