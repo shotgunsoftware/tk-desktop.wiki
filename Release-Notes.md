@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.8
+**2023-April-27**
+
+Fixes the 'osutils' ImportError generated at startup in the tk-desktop engine, which prevented the SG Desktop icon from being displayed in the Dock on MacOS, also introduces the new environment variable 'SGTK_PROJ_THUMB_OLD' to define how we want to display the project thumbnails (cropped or letterbox).
+
 # v2.6.7
 **2023-Jan-04**
 
