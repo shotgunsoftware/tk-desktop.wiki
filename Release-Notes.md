@@ -3,6 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.10
+**2024-May-16**
+
+- Add missing links to toolkit repositories.
+- Add missing link to tk-alias.
+- Enable support for Python 3.10 in CI.
+- Add open source license.
+- Add SECURITY.md file.
+- Fixes the RuntimeError that occurs silently when create any Qt application in the engine_init core hook.
+- Remove link to LMV repository.
+- Update licensing.
+- Fixes libpng iCCP warnings that are displayed when launching the desktop app from the terminal.
+
 # v2.6.9
 **2023-May-16**
 
