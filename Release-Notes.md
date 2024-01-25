@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.6.10
-**2024-May-16**
+**2024-Jan-25**
 
 - Add missing links to toolkit repositories.
 - Add missing link to tk-alias.
