@@ -6,8 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.7.2
 **2024-May-30**
 
-Remove the banner about the end of support for Python 2.
-Fix blank panel when the config does not define any actions. 
+* Remove the banner about the end of support for Python 2.
+* Fix blank panel when the config does not define any actions. 
 
 # v2.7.1
 **2024-Apr-15**
