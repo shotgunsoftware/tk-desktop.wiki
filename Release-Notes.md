@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.7.4
+**2024-Sep-9**
+
+- Prevent flaky tests
+- Create a banner to announce the end of support for Python 3 7 and SGD 1.7
+- new import for ensure_* functions
+- New build resources yml
+- Use Enum for pyside2/6
+- Standardize osutils
+
 # v2.7.3
 **2024-Jun-20**
 
