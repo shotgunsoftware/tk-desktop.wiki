@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.7.8
+**2025-Feb-25**
+
+- Fix about box / licenses encoding bug that happened on some versions of desktop on macOS.
+- Remove CentOS 7 End Of Support outdated banner.
+- Update pre-commit hook versions.
+- Update Software Credits.
+- Update license HTML.
+- Refactor __launch_app_proxy_for_project in a QThread.
+
 # v2.7.7
 **2024-Dec-10**
 
